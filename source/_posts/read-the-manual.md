@@ -1,7 +1,7 @@
 ---
 title: 阅读手册
 tags: technology linux
-date: 2026-11-07 16:09:03
+date: 2026-12-06 16:21
 ---
 
 
@@ -75,6 +75,22 @@ info 手册需要手动安装，用包管理器安装即可。
 
 info 命令具有很多快捷键，支持多窗口浏览，自定义快捷键，执行命令等功能，非常强大。详情参见 `info info`。
 
+## 自定义快捷键
+
+info 支持自定义快捷键，阅读对应的手册页：
+
+```bash
+info "(info-stnd)Custom Key Bindings"
+```
+
+## 自定义颜色
+
+info 支持彩色高亮显示跳转链接，只不过默认不启用。要阅读对应的手册页：
+
+```bash
+info "(info-stnd.info.gz)Colors and Styles"
+```
+
 # tldr 手册
 
 TL;DR = Too Long; Don't Read
@@ -85,4 +101,4 @@ TL;DR = Too Long; Don't Read
 
 使用方法：`tldr <命令>` 查看相关页面，`tldr --search <命令>` 搜索页面，`tldr --update` 同步缓存。可以使用 `tldr --language zh` 切换至中文，大部分主流命令已拥有中文的 tldr 文档。
 
-由于页面需要从远程的 Github 同步，我目前还没有成功使用过（
+由于页面需要从远程的 GitHub 同步，我目前还没有成功使用过（
