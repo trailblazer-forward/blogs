@@ -4,7 +4,7 @@
 
 # Site
 title: _trailblazer's blog
-subtitle: ''
+subtitle: 'A record of daily life.'
 description: 'Personal blog'
 keywords:
 author: _trailblazer
@@ -122,3 +122,44 @@ search:
   field: post
   content: true
   format: html
+
+markdown:
+  preset: 'commonmark'
+  render:
+    html: true
+    xhtmlOut: false
+    linkify: true
+    typopgrapher: true
+    quotes: "“”‘’"
+    permalinkSymmbol: '¶'
+  plugins:
+    - markdown-it-abbr
+    - markdown-it-cjk-breaks
+    - markdown-it-deflist
+    - markdown-it-emoji
+    - markdown-it-footnote
+    - markdown-it-ins
+    - markdown-it-mark
+    - markdown-it-sub
+    - markdown-it-sup
+    - markdown-it-checkbox
+    - markdown-it-imsize
+    - markdown-it-expandable
+    - '@renbaoshuo/markdown-it-katex'
+    - name: markdown-it-container
+      options: success
+    - name: markdown-it-container
+      options: tips
+    - name: markdown-it-container
+      options: warning
+    - name: markdown-it-container
+      options: danger
+  anchors:
+    level: 1
+    collisionSuffix: ""
+    permalink: false
+    permalinkClass: "header-anchor"
+    permalinkSide: "left"
+    permalinkSymbol: "¶"
+    case: 0
+    separator: "-"
