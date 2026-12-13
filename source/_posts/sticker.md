@@ -20,6 +20,12 @@ PiKaChu345:
 - [ ] [【为什么你需要系统性整理知识？】](https://www.bilibili.com/video/BV1XvyuBxEkb)
 - [ ] [【年度总结3：数学能力的物质基础】](https://www.bilibili.com/video/BV11kikBnERL)
 
+题库:
+
+- [Mathworld 中文版机翻](https://mathworld.net.cn/) [Mathworld](https://mathworld.wolfram.com/)
+- [Mathworld 教室-机翻](https://mathworld.net.cn/classroom/) [Mathworld Classroom](https://mathworld.wolfram.com/classroom/)
+- [Kmath 题库](https://kmath.cn/math/Ti_List.aspx)
+
 ## 游戏
 
 Terraria:
