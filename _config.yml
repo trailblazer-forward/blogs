@@ -124,7 +124,7 @@ search:
   format: html
 
 markdown:
-  preset: 'commonmark'
+  preset: 'default'
   render:
     html: true
     xhtmlOut: false
@@ -142,24 +142,19 @@ markdown:
     - markdown-it-mark
     - markdown-it-sub
     - markdown-it-sup
-    - markdown-it-checkbox
+    - markdown-it-attrs
+    - name: markdown-it-task-lists
+      options:
+        label: true
+        enabled: true
     - markdown-it-imsize
     - markdown-it-expandable
     - '@renbaoshuo/markdown-it-katex'
-    - name: markdown-it-container
-      options: success
-    - name: markdown-it-container
-      options: tips
-    - name: markdown-it-container
-      options: warning
-    - name: markdown-it-container
-      options: danger
   anchors:
     level: 1
     collisionSuffix: ""
-    permalink: false
+    permalink: true
     permalinkClass: "header-anchor"
-    permalinkSide: "left"
     permalinkSymbol: "¶"
     case: 0
     separator: "-"

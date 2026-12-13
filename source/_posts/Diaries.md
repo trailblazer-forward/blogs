@@ -2,6 +2,7 @@
 title: Diaries
 tags: Life
 date: 2026-12-06 13:36
+sticky: 1
 ---
 
 

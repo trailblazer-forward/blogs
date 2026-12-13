@@ -1,0 +1,29 @@
+li:has(.task-list-item-checkbox) {
+  list-style-type: none;
+}
+
+label:has(> .task-list-item-checkbox)::before {
+  margin-left: -1em;
+  cursor: not-allowed;
+  content: '\a0';
+  display: inline-block;
+  margin-right: .2em;
+  border: 1px solid;
+  border-radius: .2em;
+  width: .8em;
+  height: .8em;
+  vertical-align: .1em;
+  text-indent: .1em;
+  line-height: .7;
+}
+label:has(> .task-list-item-checkbox:enabled)::before {
+  cursor: pointer;
+}
+
+label:has(> .task-list-item-checkbox:checked)::before {
+ content: '\2713';
+}
+
+.task-list-item-checkbox {
+  display: none !important
+}

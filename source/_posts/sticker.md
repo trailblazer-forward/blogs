@@ -2,6 +2,7 @@
 title: 便利贴
 tags: Life
 date: 2026-12-12 21:19:00
+sticky: 10
 ---
 
 
@@ -10,7 +11,7 @@ date: 2026-12-12 21:19:00
 ## 自然科学&形式科学
 
 - [x] [【数学如何搞抽象？【Lean 教学】】](https://www.bilibili.com/video/BV17GkCzGEbs)
-- [ ] [【焰色反应是物理变化吗？】 ](https://www.bilibili.com/video/BV1g6kSz7Ecj)
+- [ ] [【焰色反应是物理变化吗？】](https://www.bilibili.com/video/BV1g6kSz7Ecj)
 
 ### 数学
 

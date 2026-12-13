@@ -1,6 +1,6 @@
 ---
 title: Linux 使用经验
-date: Invalid date
+date: 2026-12-12 8:43
 tags: technology linux
 ---
 
@@ -30,7 +30,7 @@ ArchWiki：[英文版](https://wiki.archlinux.org) [中文版](https://wiki.arch
 ## Vim
 
 清屏：`:%d`（结束后为 Normal 模式）、`ggcG`（结束后为 Insert 模式）
-清空一行并进入 Insert 模式：`S` 或 'cc'
+清空一行并进入 Insert 模式：`S` 或 `cc`
 善用寄存器，所有删除的内容都会进入寄存器，很方便进行转移。
 
 ## 键盘
