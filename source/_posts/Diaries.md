@@ -169,3 +169,7 @@ Btrfs 炸了，重装系统。这一次换成了 Artix Linux，出人意料的�
 给世界加上太多必然的是在愚弄自己，
 
 给他人加上太多必然的是在限制他人。
+
+---
+
+昨天 12.12，OpenAI 似乎终结了比赛，使用 145 页论文，以一种崭新的数学方法（算数张量几何）证明了广义黎曼猜想。[【模型数学之争的大结局（2026）】](https://www.bilibili.com/video/BV1y9yTzsENT/?share_source=copy_web&vd_source=3c1c2bc66af16e2541b8c18c8ca1b532)
