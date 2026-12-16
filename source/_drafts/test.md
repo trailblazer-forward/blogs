@@ -52,4 +52,6 @@ Danger!
 - [ ] aaa (enabled) {.enabled}
 - [x] bbb (not enabled)
 
+Helo from school.
+
 [^1]: Footnote
