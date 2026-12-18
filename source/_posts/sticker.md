@@ -26,6 +26,10 @@ PiKaChu345:
 - [Mathworld 教室-机翻](https://mathworld.net.cn/classroom/) [Mathworld Classroom](https://mathworld.wolfram.com/classroom/)
 - [Kmath 题库](https://kmath.cn/math/Ti_List.aspx)
 
+### 计算机科学&信息科学
+
+- [ ] [【不可能也分等级｜计算复杂度：从 P vs NP 到停机问题之外】](https://www.bilibili.com/video/BV1jQk8zMES3)
+
 ## 游戏
 
 Terraria:
